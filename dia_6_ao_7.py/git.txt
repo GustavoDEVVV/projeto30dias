@@ -1,0 +1,68 @@
+// GIT
+
+// Git - é um sistema de controle de versões distribuído, gratuito e de código aberto, criado em 2005 por Linus Torvalds para acompanhar mudanças em arquivos (especialmente código-fonte) ao longo do tempo.
+// GitHub - é uma plataforma na nuvem para hospedar, versionar e desenvolver software de forma colaborativa, construída em cima do sistema de controle de versão Git
+
+# -------------------------------------------------------------------------------------------------------------------------------------------------
+
+Conceito	    O que você precisa dominar
+Git	            Versionamento local do código
+GitHub	        Hospedagem e colaboração
+Branch	        Trabalhar em funcionalidades isoladas
+Merge	        Integrar alterações
+Pull Request	Solicitar revisão e integração de código
+Conflitos	    Identificar e resolver alterações incompatíveis
+.gitignore	    Impedir versionamento de arquivos desnecessários
+Commits	        Registrar alterações com mensagens claras
+
+# -------------------------------------------------------------------------------------------------------------------------------------------------
+
+Fluxo profissional de desenvolvimento:
+
+1. Atualizar a branch principal
+    - git pull origin main
+
+2. Criar uma branch
+    - git switch -c feature/nova-funcionalidade
+
+3. Desenvolver e testar
+    - Código + testes
+
+4. Registrar alterações
+    - git add . && git commit -m "feat: nova funcionalidade"
+
+5. Enviar para o GitHub
+    - git push -u origin feature/nova-funcionalidade
+
+6. Abrir Pull Request
+    - Revisão do código
+
+7. Integrar à main
+    - Merge após aprovação
+
+# -------------------------------------------------------------------------------------------------------------------------------------------------
+
+Conventional Commits:
+- feat: nova funcionalidade.
+- fix: correção de erro.
+- refactor: melhoria estrutural sem mudar comportamento.
+- docs: documentação.
+- test: testes.
+
+# -------------------------------------------------------------------------------------------------------------------------------------------------
+
+.gitignore - Arquivos que geralmente não devem subir para o GitHub
+
+# -------------------------------------------------------------------------------------------------------------------------------------------------
+
+Exemplo:
+
+.env
+.venv/
+__pycache__/
+node_modules/
+dist/
+
+# -------------------------------------------------------------------------------------------------------------------------------------------------
+
+Conflitos de merge - Acontecem quando alterações incompatíveis precisam ser integradas. Você precisa analisar as versões, decidir o conteúdo correto e concluir a integração.
